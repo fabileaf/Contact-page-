@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Contact Fab_Brazil</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap');
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: #0A0A0A;
+    background-image: radial-gradient(circle at 1px 1px, rgba(255,255,255,0.04) 1px, transparent 0);
+    background-size: 22px 22px;
+    color: #F0F0F0;
+    font-family: 'Inter', sans-serif;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+  }
+  .card {
+    max-width: 420px;
+    width: 100%;
+    text-align: center;
+  }
+  .brand {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 26px;
+    letter-spacing: 0.05em;
+    color: #C6FF4D;
+    margin-bottom: 2px;
+  }
+  .brand-sub {
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    color: #8C8C8C;
+    text-transform: uppercase;
+    margin-bottom: 36px;
+  }
+  h1 {
+    font-family: 'Bebas Neue', sans-serif;
+    font-size: 34px;
+    line-height: 1.05;
+    letter-spacing: 0.01em;
+    margin: 0 0 14px;
+  }
+  p.lead {
+    font-size: 14.5px;
+    color: #B5B5B5;
+    line-height: 1.65;
+    margin: 0 0 32px;
+  }
+  .email-box {
+    background: #161616;
+    border: 1px solid #333;
+    border-radius: 14px;
+    padding: 18px 16px;
+    margin-bottom: 16px;
+  }
+  .email-label {
+    font-size: 10.5px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #8C8C8C;
+    margin-bottom: 8px;
+  }
+  .email-text {
+    font-size: 16px;
+    font-weight: 600;
+    color: #F0F0F0;
+    word-break: break-all;
+  }
+  a.email-btn {
+    display: block;
+    background: #C6FF4D;
+    color: #0A0A0A;
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 16px;
+    padding: 16px;
+    border-radius: 12px;
+    letter-spacing: 0.02em;
+    margin-bottom: 12px;
+  }
+  a.email-btn:active { opacity: 0.85; }
+  button.copy-btn {
+    width: 100%;
+    background: transparent;
+    border: 1px solid #333;
+    color: #C6FF4D;
+    font-weight: 600;
+    font-size: 13px;
+    padding: 12px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-family: 'Inter', sans-serif;
+  }
+  .topics {
+    text-align: left;
+    margin: 28px 0 0;
+    padding: 16px 18px;
+    background: #161616;
+    border: 1px solid #333;
+    border-radius: 14px;
+  }
+  .topics-label {
+    font-size: 10.5px;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #8C8C8C;
+    margin-bottom: 10px;
+  }
+  .topics ul {
+    margin: 0;
+    padding-left: 18px;
+  }
+  .topics li {
+    font-size: 13px;
+    color: #E5E5E5;
+    padding: 4px 0;
+  }
+  .note {
+    font-size: 11.5px;
+    color: #6B6B6B;
+    margin-top: 20px;
+    line-height: 1.5;
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="brand">FAB_BRAZIL</div>
+    <div class="brand-sub">Collaborate &amp; Contact</div>
+
+    <h1>Let's Work Together</h1>
+    <p class="lead">Open to brand partnerships, collaborations, and press. Reach out directly — I read every email.</p>
+
+    <div class="email-box">
+      <div class="email-label">Email</div>
+      <div class="email-text" id="emailText">fabbrazil25@gmail.com</div>
+    </div>
+
+    <a class="email-btn" href="mailto:fabbrazil25@gmail.com?subject=Collaboration%20Inquiry">Send an Email →</a>
+    <button class="copy-btn" onclick="copyEmail()">Copy Email Address</button>
+
+    <div class="topics">
+      <div class="topics-label">Happy to discuss</div>
+      <ul>
+        <li>Brand partnerships &amp; sponsorships</li>
+        <li>Fitness &amp; wellness collaborations</li>
+        <li>Content creation</li>
+        <li>Press &amp; interviews</li>
+      </ul>
+    </div>
+
+    <p class="note">Response time is usually 2–3 business days.</p>
+  </div>
+
+  <script>
+    function copyEmail() {
+      const email = "fabbrazil25@gmail.com";
+      navigator.clipboard.writeText(email).then(function() {
+        const btn = document.querySelector('.copy-btn');
+        const original = btn.textContent;
+        btn.textContent = "Copied!";
+        setTimeout(function() { btn.textContent = original; }, 1500);
+      });
+    }
+  </script>
+</body>
+</html>
